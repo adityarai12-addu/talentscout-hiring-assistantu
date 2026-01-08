@@ -18,11 +18,6 @@ This project uses **Mistral (7B)** running locally using **Ollama**.
 - Better privacy for candidate data
 - Faster local inference
 
-## 🚀 How to Run
-
-### 1. Start Ollama server
-```bash
-ollama serve
 
 ## ⚠️ Initial Implementation (OpenAI – Issues Faced)
 
